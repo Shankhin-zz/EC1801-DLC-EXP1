@@ -134,6 +134,9 @@ The waveform should agree with the truth table.
 The Boolean function $F(A,B) = \Sigma m(0,1,3)$ was minimized to $F = A' + B$ and successfully implemented using Verilog HDL.
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 
+### Output (DVE Waveform)
+![DVE Waveform](dve_waveform.png)
+
 ## 7. Viva-Voce Questions
 1. What is Boolean function minimization?
 2. What is a minterm?
